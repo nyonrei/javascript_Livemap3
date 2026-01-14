@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ライブ会場MAP</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+     crossorigin=""/>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+     crossorigin=""></script>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1><a style="color:inherit; text-decoration:none;">ライブ会場MAP</a></h1>
+  </header>
+  <main>
+    <h2 style="text-align: center; font-size: 30px;">マップについて</h2>
+    <p style="text-align: center;">
+       このマップでは、福岡市内のライブ会場の位置を表示しています。<br>
+       各ピンをクリックすると、会場名と会場の外観が表示されます（外観が表示されない会場も有り）。<br>
+       表示された会場名をクリックすると、各会場のHPにとびますので、会場の詳細はリンク先で確認できます。</p>
+   <div id="map"></div>
+  </main>
+  <footer>
+  </footer>
+</body>
+
+</html>
